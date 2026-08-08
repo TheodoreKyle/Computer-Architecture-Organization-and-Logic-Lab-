@@ -1,0 +1,14 @@
+a 100
+mov ah, 0
+mov bh, 0
+mov al, 5
+add al, 8
+add al, 4
+add al, 7 
+add al, 6 
+mov bl, 5
+div bl
+
+r
+t 0a
+q

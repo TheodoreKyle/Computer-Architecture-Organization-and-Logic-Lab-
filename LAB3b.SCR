@@ -1,0 +1,21 @@
+a 200
+db 5
+db 8
+db 4
+db 7
+db 6
+
+a 100
+mov ah,0
+mov bh,0
+mov al, [200]
+add al, [201]
+add al, [202]
+add al, [203]
+add al, [204]
+mov bl, 5
+div bl
+
+r
+t 0a
+q

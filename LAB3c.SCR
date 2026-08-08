@@ -1,0 +1,26 @@
+a 200
+db 5
+db 8
+db 4
+db 7
+db 6
+
+a 100
+mov ah, 0
+mov bh, 0
+mov si, 200
+mov al, [si]
+inc si
+add al, [si]
+inc si
+add al, [si]
+inc si
+add al, [si]
+inc si
+add al, [si]
+mov bl, 5
+div bl
+
+r
+t 0e
+q
